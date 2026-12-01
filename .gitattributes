@@ -1,0 +1,6 @@
+# Store and check out every text file with LF line endings, on every OS.
+# Prettier expects LF, and the Linux CI runner uses LF.
+* text=auto eol=lf
+
+# Binary files: never touch their bytes.
+*.png binary
