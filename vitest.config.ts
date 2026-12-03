@@ -9,6 +9,8 @@ export default defineConfig({
       // Only the two modules that call the APIs count toward coverage.
       include: ['src/weather.ts', 'src/places.ts'],
       reporter: ['text', 'html'],
+      // CI fails if the tests cover less than 80% of the lines in these modules.
+      thresholds: { lines: 80 },
     },
   },
 });
